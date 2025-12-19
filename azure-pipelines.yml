@@ -85,7 +85,7 @@ stages:
     steps:
     - task: ManualValidation@1
       inputs:
-        notifyUsers: 'niteshrao40m@gmail.com'
+        notifyUsers: 'vatsv29@gmail.com'
         instructions: 'Approve Terraform Apply for Dev environment'
 
 # ================= APPLY =================
